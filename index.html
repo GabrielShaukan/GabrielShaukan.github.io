@@ -110,7 +110,7 @@
           <p class="section-label">// about</p>
           <h2>From product engineering to AI infrastructure</h2>
           <p>I started out in test automation and load testing, moved into backend engineering with Java, Spring Boot and .NET, and gradually took ownership of everything around the code: the pipelines, the containers, the clusters and the on-call rotation. That path shaped how I think about platforms. They exist to make product teams fast and safe, and they should feel boring in production, even when the workload is a GPU hungry language model.</p>
-          <p>At SAP I build and operate the AI infrastructure behind partner generative AI applications on SAP Business AI Platform. That means GPU node pools and the NVIDIA GPU Operator, self-hosted model serving with vLLM shared by many tenants, capacity planning for expensive accelerators, and usage metering so inference can be billed. Around it sits the platform work that makes AI enterprise ready: Kubernetes on Gardener, Helm and Argo CD, automated tenant lifecycle, OIDC based identity, observability with Prometheus, Grafana and OpenTelemetry, incident recovery and credential rotation.</p>
+          <p>At SAP I build and operate the AI infrastructure behind partner generative AI applications on SAP Business AI Platform. That means GPU node pools and the NVIDIA GPU Operator, self-hosted model serving with vLLM shared by many tenants, capacity planning for expensive accelerators, and usage metering so inference can be billed. Around it sits the platform work that makes AI enterprise ready: Kubernetes on Gardener, Helm and Argo CD, automated tenant lifecycle, OIDC based identity, observability with Prometheus, Grafana and OpenTelemetry, incident response and secret management.</p>
           <p>I care a lot about leaving systems and people better than I found them. I mentor engineers, write the documentation I wish I had found, and help my team adopt AI-assisted engineering in a pragmatic, reviewable way.</p>
         </div>
         <ul class="facts" aria-label="Quick facts">
@@ -178,7 +178,7 @@
               <li>Plan GPU capacity and autoscaling, including scale-from-zero node pools for accelerators that are too expensive to leave idle.</li>
               <li>Deliver every environment through Helm and Argo CD hub and spoke GitOps on Gardener, with infrastructure managed by Crossplane and Flux.</li>
               <li>Automate tenant provisioning and lifecycle, integrating subscriptions, identity, databases, vector extensions and object storage.</li>
-              <li>Lead incident recovery and platform-wide credential rotation, and turn the lessons into runbooks for operations handover.</li>
+              <li>Own incident response, secret management and runbooks for a smooth handover to operations.</li>
               <li>Prepare the AI platform for sovereign cloud deployments and mentor engineers in the team.</li>
             </ul>
             <ul class="tags" aria-label="Technologies">
